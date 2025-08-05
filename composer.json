@@ -1,0 +1,28 @@
+{
+    "name": "klm/student-data-export",
+    "description": "A package to help PHP developers export student data to other systems\"",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Klm\\StudentDataExport\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kevin Lopez Mader",
+            "email": "maderk@bc.edu"
+        }
+    ],
+    "require": {
+        "illuminate/support": "^12.21"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.8",
+        "orchestra/testbench": "^10.4"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
